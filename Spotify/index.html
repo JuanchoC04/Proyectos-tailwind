@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+      integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body class="bg-black grid grid-rows-[65px_auto_85px] h-screen">
+    <!-- BARRA DE NAVEGACIÓN -->
+    <nav
+      class="bg-black grid grid-cols-[350px_auto_350px] text-white flex justify-between items-center sticky top-0 z-50"
+    >
+      <!-- LOGO -->
+      <div class="ml-5">
+        <i class="fa-brands fa-spotify text-white text-4xl"></i>
+      </div>
+      <!-- BUSCADOR-->
+      <div class="relative flex items-center">
+        <!--ICONO CASITA-->
+        <button
+          class="mr-2 p-3.5 rounded-full flex items-center justify-center bg-[#1f1f1f] cursor-pointer hover:bg-[#2a2a2a] transition-all text-zinc-400 hover:text-white"
+        >
+          <i class="fa-solid fa-house text-2xl"></i>
+        </button>
+        <span class="flex absolute left-18 text-zinc-400">
+          <i
+            class="fa-solid fa-magnifying-glass cursor-pointer text-2xl hover:text-white focus:text-white justify-center"
+          ></i>
+        </span>
+
+        <!-- UNPUT DE BUSQUEDA-->
+        <input
+          type="text"
+          placeholder="¿Qué quieres reproducir?"
+          class="w-full bg-[#1f1f1f] text-sm text-white placeholder-zinc-400 py-3.5 pl-12 pr-60 rounded-full border border-transparent focus:border-white outline-none transition-all"
+        />
+
+        <!-- EXPLORAR-->
+        <span
+          class="flex absolute right-2 text-zinc-400 hover:text-white cursor-pointer border-l border-gray-600 pl-1"
+        >
+          <i class="fa-regular fa-compass text-2xl"></i>
+        </span>
+      </div>
+
+      <!-- LOGIN -->
+      <div class="flex justify-end items-center gap-x-4">
+        <!-- INSTALAR -->
+        <a
+          href="#"
+          class="flex items-center gap-2 text-base font-bold text-gray-300 hover:text-white hover:scale-105 transition-all"
+        >
+          <i class="fa-regular fa-circle-down text-xl"></i>
+          <span class="flex">Instalar aplicación</span>
+        </a>
+
+        <!-- CAMPANITA -->
+        <button class="text-zinc-400 hover:text-white text-base cursor-pointer">
+          <i class="fa-regular fa-bell"></i>
+        </button>
+
+        <button class="text-zinc-400 hover:text-white text-base cursor-pointer">
+          <i class="fa-solid fa-people-group"></i>
+        </button>
+
+        <!-- AVATAR -->
+        <button
+          class="bg-[#191414] mr-2 p-1 rounded-full hover:scale-105 transition-transform border border-gray-800"
+        >
+          <img
+            src="https://yt3.ggpht.com/hdWbw0tlkYsqXGRG1hJYbCKC5I1kLfvMl3XQ1ZWIVMz9UcRB71Gigv-lGkUpT8Wz76nMwYjVaw=s108-c-k-c0x00ffffff-no-rj"
+            alt="Avatar"
+            class="w-8 h-8 rounded-full object-cover"
+          />
+        </button>
+      </div>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="grid grid-cols-[410px_auto_390px] mx-2 gap-2">
+      <!--BIBLIOTECA-->
+      <div class="bg-zinc-900 rounded-lg">
+        <!--MENU SUPERIOR DE BIBLIOTECA-->
+        <div class="flex flex-col">
+          <div class="flex px-5 py-4 items-center justify-between">
+            <div>
+              <h2 class="text-white font-bold text-lg">Tu biblioteca</h2>
+            </div>
+            <div class="flex gap-x-3">
+              <button
+                class="text-white font-bold text-md bg-[#1f1f1f] px-4 py-2 rounded-full cursor-pointer hover:bg-[#2a2a2a] transition-all text-zinc-400 hover:text-white"
+              >
+                <i class="fa-solid fa-plus"></i>
+                <span class="text-white">Crear</span>
+              </button>
+              <button
+                class="text-white text-md p-2 rounded-full cursor-pointer hover:bg-[#2a2a2a] transition-all text-zinc-400 hover:text-white"
+              >
+                <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+              </button>
+            </div>
+          </div>
+          <!-- ETIQUETAS DE BUSQUEDA RÁPIDA-->
+          <div class="flex gap-3 px-5">
+            <button
+              class="px-4 py-2 rounded-full text-white bg-zinc-800 font-bold text-sm cursor-pointer hover:bg-[#2a2a2a] transition-all"
+            >
+              Playlist
+            </button>
+            <button
+              class="px-4 py-2 rounded-full text-white bg-zinc-800 font-bold text-sm cursor-pointer hover:bg-[#2a2a2a] transition-all"
+            >
+              Artista
+            </button>
+            <button
+              class="px-4 py-2 rounded-full text-white bg-zinc-800 font-bold text-sm cursor-pointer hover:bg-[#2a2a2a] transition-all"
+            >
+              Podcasts
+            </button>
+            <button
+              class="px-4 py-2 rounded-full text-white bg-zinc-800 font-bold text-sm cursor-pointer hover:bg-[#2a2a2a] transition-all"
+            >
+              Álbumes
+            </button>
+          </div>
+          <!--LUPA Y RECIENTES-->
+          <div class="flex flex-row px-5 py-4 justify-between">
+            <i class="fa-solid fa-magnifying-glass text-white text-xl"></i>
+            <div class="cursor-pointer text-zinc-400 items-center">
+              <span class="text-zinc-400 text-md font-medium">Recientes</span>
+              <i class="fa-solid fa-bars text-xl"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-gradient-to-b from-yellow-300/30 via-zinc-900 to-zinc-900 rounded-lg"
+      ></div>
+      <div class="bg-zinc-900 rounded-lg"></div>
+    </div>
+
+    <!-- PIE DE PAGINA -->
+    <div class="bg-black"></div>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>

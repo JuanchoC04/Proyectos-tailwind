@@ -1,21 +1,76 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinex</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+        integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
 
 </head>
 
 <body>
+    <nav
+        class="grid grid-cols-[300px_minmax(400px,1fr)_200px] h-20 place-items-center bg-gradient-to-b from-orange-600 to-red-600 fixed top-0 w-full z-5 ">
+        <!--LOGO DE CINEX-->
+        <div class="flex justify-center items-center"><img
+                src="https://www.cinex.com.ve/assets/images/xlogo.png.pagespeed.ic.g7fFsLLvP4.webp" alt="logocinex"
+                class="w-auto h-15">
+        </div>
+        <!--BOTONES DE NAVEGACIÓN-->
+        <div class="flex justify-center items-center gap-10">
+            <button
+                class="bg-transparent text-white border-2 border-white rounded-full font-extrabold p-3 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-110">CARTELERA</button>
+            <button
+                class="bg-transparent text-white border-2 border-white rounded-full font-extrabold p-3 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-110">DULCERÍA</button>
+            <button
+                class="bg-transparent text-white border-2 border-white rounded-full font-extrabold p-3 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-110">ESTRENOS</button>
+            <button
+                class="bg-transparent text-white border-2 border-white rounded-full font-extrabold p-3 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-110">CINES</button>
+            <button
+                class="bg-transparent text-white border-2 border-white rounded-full font-extrabold p-3 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-110">COMERCIALIZACIÓN</button>
+            <button
+                class="bg-transparent text-white border-2 border-white rounded-full font-extrabold p-3 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-110">CONTÁCTANOS</button>
+        </div>
+        <!--INICIO DE SESIÓN-->
+        <div class="flex justify-center items-center gap-6">
+            <button
+                class="bg-transparent text-white border-2 border-white rounded-full font-extrabold p-3 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-110"><i
+                    class="fa-solid fa-user"></i>INGRESAR</button>
+        </div>
+        <!--IMAGEN DE FONDO-->
+        <!--
+        <div class="">
+            <div class="absolute inset-0 bg-cover bg-center opacity-50 pointer-events-none z-[-1]"
+                style="background-image: url('https://m.media-amazon.com/images/S/pv-target-images/aa3f8264f1891b7b2852201d37c9c89b0c256475282338f4a860d2adbeff8091.jpg');">
+            </div>
+        </div> -->
+    </nav>
+    <main class="pt-28 px-6 lg:px-16 max-w-7xl mx-auto min-h-screen">
+        <!-- FONDO -->
 
-  <script>
-    AOS.init();
-  </script>
+        <div class="">
+            <!--PELICULAS DE ESTRENO-->
+            <div class="bg-white grid grid-cols-[400px_auto] h-20 place-items-center">
+                <div class="flex font-extrabold p-3 place-items-center">
+                    <img src="https://www.cinex.com.ve/assets/images/posters/88a6bc81ceba2905a66b494e950bc281.jpg.pagespeed.ce.AmFpa-MDt_.jpg"
+                        alt="minions" class="rounded-2xl">
+                </div>
+                <div class="flex font-extrabold p-3 place-items-center">
+                    PELICULAS DE ESTRENO
+                </div>
+            </div>
+            <div class="bg-gradient-to-b from-orange-600 to-red-600">
+                <div>
+                    <h1>hola mundo</h1>
+                </div>
+            </div>
+        </div>
+    </main>
+
 </body>
 
 </html>

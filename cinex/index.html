@@ -1,476 +1,642 @@
 <!doctype html>
 <html lang="es">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Cinex</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-</head>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
 
-<body class="bg-zinc-950 text-white font-sans antialiased selection:bg-orange-600 selection:text-white">
-    <!-- ------------------------ FONDO FIJO GENERAL DE LA PÁGINA ----------------------->
+  <body
+    class="bg-zinc-950 text-white font-sans antialiased selection:bg-orange-600 selection:text-white"
+  >
+    <!-- ------------------------ FONDO FIJO ----------------------->
     <div class="fixed inset-0 z-0 pointer-events-none">
-        <div
-            class="absolute inset-0 bg-[url('https://www.lovevalencia.com/wp-content/uploads/2011/09/cinee.jpg')] bg-cover bg-center bg-fixed">
-        </div>
-        <div class="absolute inset-0 bg-gradient-to-b from-blue-900/90 to-black/90"></div>
+      <div
+        class="absolute inset-0 bg-[url('https://www.lovevalencia.com/wp-content/uploads/2011/09/cinee.jpg')] bg-cover bg-center bg-fixed"
+      ></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-b from-blue-900/90 to-black/90"
+      ></div>
     </div>
 
     <!--  NAV SUPERIOR -->
     <nav
-        class="flex flex-col md:grid md:grid-cols-[200px_minmax(400px,1fr)_180px] h-auto md:h-20 place-items-center bg-gradient-to-b from-orange-600 to-red-600 fixed top-0 w-full z-50 shadow-xl px-4 py-3 md:py-0 gap-3 md:gap-0">
-        <!-- LOGO DE CINEX -->
-        <div class="flex justify-center items-center">
-            <img src="https://www.cinex.com.ve/assets/images/xlogo.png.pagespeed.ic.g7fFsLLvP4.webp" alt="logocinex"
-                class="w-auto h-10 md:h-12 object-contain" />
-        </div>
+      class="flex flex-col lg:grid lg:grid-cols-[200px_minmax(400px,1fr)_180px] h-auto lg:h-20 place-items-center bg-gradient-to-b from-orange-600 to-red-600 fixed top-0 w-full z-50 shadow-xl px-4 py-3 lg:py-0 gap-3 lg:gap-0"
+    >
+      <!-- LOGO DE CINEX -->
+      <div class="flex justify-center items-center">
+        <img
+          src="https://www.cinex.com.ve/assets/images/xlogo.png.pagespeed.ic.g7fFsLLvP4.webp"
+          alt="logocinex"
+          class="w-auto h-10 lg:h-12 object-contain"
+        />
+      </div>
 
-        <!-- BOTONES DE NAVEGACIÓN -->
-        <div
-            class="flex justify-start md:justify-center items-center gap-2 lg:gap-3 w-full overflow-x-auto no-scrollbar py-1">
-            <button
-                class="bg-transparent text-white border-2 border-white rounded-full font-extrabold px-3.5 py-1.5 md:py-2 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-105 text-xs whitespace-nowrap">
-                CARTELERA
-            </button>
-            <button
-                class="bg-transparent text-white border-2 border-white rounded-full font-extrabold px-3.5 py-1.5 md:py-2 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-105 text-xs whitespace-nowrap">
-                DULCERÍA
-            </button>
-            <button
-                class="bg-transparent text-white border-2 border-white rounded-full font-extrabold px-3.5 py-1.5 md:py-2 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-105 text-xs whitespace-nowrap">
-                ESTRENOS
-            </button>
-            <button
-                class="bg-transparent text-white border-2 border-white rounded-full font-extrabold px-3.5 py-1.5 md:py-2 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-105 text-xs whitespace-nowrap">
-                CINES
-            </button>
-            <button
-                class="bg-transparent text-white border-2 border-white rounded-full font-extrabold px-3.5 py-1.5 md:py-2 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-105 text-xs whitespace-nowrap">
-                COMERCIALIZACIÓN
-            </button>
-            <button
-                class="bg-transparent text-white border-2 border-white rounded-full font-extrabold px-3.5 py-1.5 md:py-2 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-105 text-xs whitespace-nowrap">
-                CONTÁCTANOS
-            </button>
-        </div>
+      <!-- BOTONES DE NAVEGACIÓN -->
+      <div
+        class="grid grid-cols-3 lg:flex justify-start lg:justify-center items-center gap-2 lg:gap-3 w-full py-1"
+      >
+        <button
+          class="bg-transparent text-white border-2 border-white rounded-full font-extrabold px-3.5 py-1.5 lg:py-2 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-105 text-xs whitespace-nowrap"
+        >
+          CARTELERA
+        </button>
+        <button
+          class="bg-transparent text-white border-2 border-white rounded-full font-extrabold px-3.5 py-1.5 lg:py-2 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-105 text-xs whitespace-nowrap"
+        >
+          DULCERÍA
+        </button>
+        <button
+          class="bg-transparent text-white border-2 border-white rounded-full font-extrabold px-3.5 py-1.5 lg:py-2 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-105 text-xs whitespace-nowrap"
+        >
+          ESTRENOS
+        </button>
+        <button
+          class="bg-transparent text-white border-2 border-white rounded-full font-extrabold px-3.5 py-1.5 lg:py-2 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-105 text-xs whitespace-nowrap"
+        >
+          CINES
+        </button>
+        <button
+          class="bg-transparent text-white border-2 border-white rounded-full font-extrabold px-3.5 py-1.5 lg:py-2 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-105 text-xs whitespace-nowrap"
+        >
+          COMERCIALIZACIÓN
+        </button>
+        <button
+          class="bg-transparent text-white border-2 border-white rounded-full font-extrabold px-3.5 py-1.5 lg:py-2 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-105 text-xs whitespace-nowrap"
+        >
+          CONTÁCTANOS
+        </button>
+      </div>
 
-        <!-- INICIO DE SESIÓN -->
-        <div class="hidden md:flex justify-center items-center">
-            <button
-                class="bg-transparent text-white border-2 border-white rounded-full font-extrabold px-4 py-2 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-105 text-xs whitespace-nowrap flex items-center gap-2">
-                <i class="fa-solid fa-user"></i>INGRESAR
-            </button>
-        </div>
+      <!-- INICIO DE SESIÓN -->
+      <div class="hidden lg:flex justify-center items-center">
+        <button
+          class="bg-transparent text-white border-2 border-white rounded-full font-extrabold px-4 py-2 cursor-pointer transition-all duration-300 ease-in-out hover:bg-white hover:text-orange-600 hover:scale-105 text-xs whitespace-nowrap flex items-center gap-2"
+        >
+          <i class="fa-solid fa-user"></i>INGRESAR
+        </button>
+      </div>
     </nav>
 
     <!----------------------- CONTENIDO PRINCIPAL----------------------->
-    <main class="relative z-10 flex flex-col gap-8 pb-20 w-full pt-28 md:pt-20">
-        <!----------------------- SECCIÓN 1: DESTACADO MINIONS----------------------->
-        <section
-            class="grid grid-cols-1 md:grid-cols-[minmax(300px,1fr)_minmax(400px,2fr)] w-full min-h-screen bg-white text-black shadow-xl relative z-0 py-10 md:py-0 gap-6">
+    <main class="relative z-10 flex flex-col gap-8 pb-20 w-full pt-28 lg:pt-20">
+      <!----------------------- SECCION 1 DESTACADO MINIONS----------------------->
+      <section
+        class="flex flex-col lg:grid lg:grid-cols-[minmax(300px,1fr)_minmax(400px,2fr)] w-full min-h-screen bg-white text-black shadow-xl relative z-0 py-12 lg:py-0 gap-8 items-center"
+      >
+        <!-- IMAGEN PARA EL FONDO-->
+        <div
+          class="absolute inset-0 bg-[url('https://static.wikia.nocookie.net/minion/images/3/34/Los_Minions.jpg/revision/latest/scale-to-width-down/1200?cb=20240201133153&path-prefix=es')] bg-cover bg-center bg-fixed opacity-20 pointer-events-none z-[-1]"
+        ></div>
+        <!-- COLUMNA 1: PÓSTER DE MINIONS  -->
+        <div class="flex justify-center lg:justify-end items-center p-2 w-full">
+          <img
+            src="https://www.cinex.com.ve/assets/images/posters/88a6bc81ceba2905a66b494e950bc281.jpg.pagespeed.ce.AmFpa-MDt_.jpg"
+            alt="Minions & Monsters"
+            class="rounded-2xl w-64 sm:w-80 md:w-96 lg:w-[300px] h-auto shadow-2xl object-cover hover:scale-105 transition-transform duration-300"
+          />
+        </div>
 
-            <!-- IMAGEN PARA EL FONDO-->
+        <!-- COLUMNA 2: TÍTULOS Y SINOPSIS  -->
+        <div
+          class="flex flex-col font-black items-center lg:items-start leading-none justify-center w-full text-center lg:text-left"
+        >
+          <div
+            class="z-10 max-w-7xl mx-auto px-6 flex flex-col items-center lg:items-start gap-4 lg:gap-6"
+          >
+            <div>
+              <h1
+                class="bg-gradient-to-r from-orange-600 via-red-600 to-red-600 bg-clip-text text-transparent text-5xl sm:text-7xl lg:text-[110px] tracking-tight"
+              >
+                Minions &
+              </h1>
+              <h1
+                class="text-black text-6xl sm:text-8xl lg:text-[140px] -mt-2 lg:-mt-8 tracking-tight"
+              >
+                Monsters
+              </h1>
+            </div>
+            <!-- SINOPSIS -->
+            <p
+              class="text-gray-600 font-normal text-sm sm:text-base lg:text-xl leading-relaxed max-w-2xl mt-2 lg:mt-4"
+            >
+              Los Minions regresan en una divertida aventura repleta de
+              traviesas criaturas y monstruos inesperados. Una experiencia para
+              disfrutar en familia.
+            </p>
+
+            <!-- BOTONES DE ACCIÓN -->
             <div
-                class="absolute inset-0 bg-[url('https://static.wikia.nocookie.net/minion/images/3/34/Los_Minions.jpg/revision/latest/scale-to-width-down/1200?cb=20240201133153&path-prefix=es')] bg-cover bg-center bg-fixed opacity-20 pointer-events-none z-[-1]">
+              class="flex flex-wrap justify-center lg:justify-start items-center gap-3 sm:gap-5 mt-4 lg:mt-6"
+            >
+              <button
+                class="bg-gradient-to-b from-orange-600 to-red-600 text-white font-extrabold px-6 lg:px-8 py-3 lg:py-4 rounded-full transition-all duration-300 hover:scale-110 flex items-center gap-3 text-sm lg:text-base cursor-pointer shadow-xl"
+              >
+                <i class="fa-solid fa-ticket text-base lg:text-lg"></i>
+                COMPRAR BOLETOS
+              </button>
+
+              <a
+                href="https://www.youtube.com/watch?v=4Wm2P-4Ilvc"
+                target="_blank"
+                class="border-2 border-black text-black font-extrabold px-6 lg:px-8 py-3 lg:py-4 rounded-full cursor-pointer transition-all duration-300 ease-in-out hover:bg-black hover:text-white hover:scale-110 text-sm lg:text-base"
+              >
+                VER TRAILER
+              </a>
             </div>
-            <!-- COLUMNA 1: PÓSTER DE MINIONS -->
-            <div class="flex justify-center md:justify-end items-center p-2">
-                <img src="https://www.cinex.com.ve/assets/images/posters/88a6bc81ceba2905a66b494e950bc281.jpg.pagespeed.ce.AmFpa-MDt_.jpg"
-                    alt="Minions & Monsters"
-                    class="rounded-2xl w-64 sm:w-80 md:w-96 lg:w-[420px] h-auto shadow-2xl object-cover hover:scale-105 transition-transform duration-300" />
+          </div>
+        </div>
+      </section>
+
+      <!----------------------- SECCIÓN 2 CARTELERA --------------->
+      <section
+        class="flex flex-col gap-8 mx-auto px-4 sm:px-8 lg:px-16 pb-12 lg:pb-20"
+      >
+        <!-- TÍTULO  -->
+        <div class="flex items-center justify-center">
+          <div class="flex items-center gap-3">
+            <h2
+              class="text-2xl sm:text-3xl lg:text-5xl font-black tracking-wider text-white uppercase"
+            >
+              En Cartelera
+            </h2>
+          </div>
+        </div>
+
+        <!-- GRID DE PELÍCULAS -->
+        <div
+          class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 sm:gap-6"
+        >
+          <!-- TARJETA PELÍCULA 1 -->
+          <div
+            class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer"
+          >
+            <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
+              <img
+                src="https://cinesunidosweb.blob.core.windows.net/poster/HO00005974.jpg"
+                alt="Odisea"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl"
+              />
             </div>
-
-            <!-- COLUMNA 2: TÍTULOS Y SINOPSIS -->
-            <div class="flex flex-col font-black items-start leading-none justify-center w-full">
-                <div class="z-10 max-w-7xl mx-auto px-6 lg:items-start sm:items-center gap-8">
-                    <div>
-                        <h1
-                            class="bg-gradient-to-r from-orange-600 via-red-600 to-red-600 bg-clip-text text-transparent text-5xl sm:text-7xl lg:text-[110px] tracking-tight">
-                            Minions &
-                        </h1>
-                        <h1 class="text-black text-6xl sm:text-8xl lg:text-[140px] -mt-2 lg:-mt-8 tracking-tight">
-                            Monsters
-                        </h1>
-                    </div>
-                    <!-- SINOPSIS CORTA (Ligeramente más grande: text-base lg:text-xl) -->
-                    <p
-                        class="text-gray-600 font-normal text-sm sm:text-lg lg:text-xl leading-relaxed max-w-2xl mt-4 md:mt-6">
-                        Los Minions regresan en una divertida aventura repleta de
-                        traviesas criaturas y monstruos inesperados. Una experiencia para
-                        disfrutar en familia.
-                    </p>
-
-                    <!-- BOTONES DE ACCIÓN (Escalados con px-8 py-4 y text-base) -->
-                    <div class="flex flex-wrap items-center gap-3 sm:gap-5 mt-6 md:mt-8">
-                        <button
-                            class="bg-gradient-to-b from-orange-600 to-red-600 text-white font-extrabold px-6 md:px-8 py-3 md:py-4 rounded-full transition-all duration-300 hover:scale-110 flex items-center gap-3 text-sm md:text-base cursor-pointer shadow-xl">
-                            <i class="fa-solid fa-ticket text-base md:text-lg"></i>
-                            COMPRAR BOLETOS
-                        </button>
-
-                        <a href="https://www.youtube.com/watch?v=4Wm2P-4Ilvc" target="_blank"
-                            class="border-2 border-black text-black font-extrabold px-6 md:px-8 py-3 md:py-4 rounded-full cursor-pointer transition-all duration-300 ease-in-out hover:bg-black hover:text-white hover:scale-110 text-sm md:text-base">
-                            VER TRAILER
-                        </a>
-                    </div>
-                </div>
+            <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
+              <h3
+                class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1"
+              >
+                La Odisea
+              </h3>
+              <span class="text-xs text-gray-500 font-medium">
+                Acción / Aventura</span
+              >
+              <button
+                class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2"
+              >
+                <i class="fa-solid fa-ticket text-xs"></i> Comprar
+              </button>
             </div>
-        </section>
+          </div>
 
-        <!----------------------- SECCIÓN 2 CARTELERA --------------->
-        <section class="flex flex-col gap-8  mx-auto px-4 sm:px-8 lg:px-16 pb-12 md:pb-20">
-            <!-- TÍTULO DE LA SECCIÓN CARTELERA -->
-            <div class="flex items-center justify-center">
-                <div class="flex items-center gap-3">
-                    <h2 class="text-2xl sm:text-3xl lg:text-5xl font-black tracking-wider text-white uppercase">
-                        En Cartelera
-                    </h2>
-                </div>
+          <!-- TARJETA PELÍCULA 2 -->
+          <div
+            class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer"
+          >
+            <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
+              <img
+                src="https://www.cinex.com.ve/assets/images/posters/edd5cddc9d89f53ffb3305f8b2668572.jpg"
+                alt="Moana"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl"
+              />
             </div>
-
-            <!-- GRID DE PELÍCULAS -->
-            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 sm:gap-6">
-                <!-- TARJETA PELÍCULA 1 -->
-                <div
-                    class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer">
-                    <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
-                        <img src="https://cinesunidosweb.blob.core.windows.net/poster/HO00005974.jpg" alt="Odisea"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl" />
-                    </div>
-                    <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
-                        <h3
-                            class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1">
-                            La Odisea
-                        </h3>
-                        <span class="text-xs text-gray-500 font-medium"> Acción / Aventura</span>
-                        <button
-                            class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-ticket text-xs"></i> Comprar
-                        </button>
-                    </div>
-                </div>
-
-                <!-- TARJETA PELÍCULA 2 -->
-                <div
-                    class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer">
-                    <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
-                        <img src="https://www.cinex.com.ve/assets/images/posters/edd5cddc9d89f53ffb3305f8b2668572.jpg"
-                            alt="Moana"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl" />
-                    </div>
-                    <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
-                        <h3
-                            class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1">
-                            Moana
-                        </h3>
-                        <span class="text-xs text-gray-500 font-medium">Animación / Aventura</span>
-                        <button
-                            class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-ticket text-xs"></i> Comprar
-                        </button>
-                    </div>
-                </div>
-
-                <!-- TARJETA PELÍCULA 3 -->
-                <div
-                    class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer">
-                    <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
-                        <img src="https://www.cinex.com.ve/assets/images/posters/954951f20c65fe3d130e9f57372467ee.jpg"
-                            alt="Toy Story 5"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl" />
-                    </div>
-                    <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
-                        <h3
-                            class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1">
-                            Toy Story 5
-                        </h3>
-                        <span class="text-xs text-gray-500 font-medium">Animación / Aventura</span>
-                        <button
-                            class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-ticket text-xs"></i> Comprar
-                        </button>
-                    </div>
-                </div>
-
-                <!-- TARJETA PELÍCULA 4 -->
-                <div
-                    class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer">
-                    <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
-                        <img src="https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
-                            alt="Spiderman"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl" />
-                    </div>
-                    <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
-                        <h3
-                            class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors">
-                            Spiderman
-                            <span class="font-light text-xs text-gray-500 block">Brand New Day</span>
-                        </h3>
-
-                        <span class="text-xs text-gray-500 font-medium">Ciencia Ficción / Aventura</span>
-                        <button
-                            class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-ticket text-xs"></i> Comprar
-                        </button>
-                    </div>
-                </div>
-                <!-- TARJETA PELÍCULA 5 -->
-                <div
-                    class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer col-span-2 sm:col-span-1">
-                    <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
-                        <img src="https://www.cinex.com.ve/assets/images/posters/d7482a6ae4ec5f39fce2c20ddfea0569.jpg.pagespeed.ce.ekQRthAAwA.jpg"
-                            alt="Backrooms"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl" />
-                    </div>
-                    <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
-                        <h3
-                            class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1">
-                            Backrooms
-                        </h3>
-
-                        <span class="text-xs text-gray-500 font-medium">Terror</span>
-                        <button
-                            class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-ticket text-xs"></i> Comprar
-                        </button>
-                    </div>
-                </div>
-                <!-- TARJETA PELÍCULA 6 -->
-                <div
-                    class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer col-span-2 sm:col-span-1">
-                    <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
-                        <img src="https://cinesunidosweb.blob.core.windows.net/poster/HO00006103.jpg"
-                            alt="Evil Dead: En Llamas"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl" />
-                    </div>
-                    <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
-                        <h3
-                            class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1">
-                            Evil Dead: En Llamas
-                        </h3>
-
-                        <span class="text-xs text-gray-500 font-medium">Terror</span>
-                        <button
-                            class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-ticket text-xs"></i> Comprar
-                        </button>
-                    </div>
-                </div>
+            <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
+              <h3
+                class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1"
+              >
+                Moana
+              </h3>
+              <span class="text-xs text-gray-500 font-medium"
+                >Animación / Aventura</span
+              >
+              <button
+                class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2"
+              >
+                <i class="fa-solid fa-ticket text-xs"></i> Comprar
+              </button>
             </div>
-        </section>
+          </div>
 
-        <!----------------------- SECCIÓN 3 PREVENTA --------------->
-        <section class="flex flex-col gap-8  mx-auto px-4 sm:px-8 lg:px-16 pb-12 md:pb-20">
-            <!-- TÍTULO DE LA SECCIÓN CARTELERA -->
-            <div class="flex items-center justify-center">
-                <div class="flex items-center gap-3">
-                    <h2 class="text-2xl sm:text-3xl lg:text-5xl font-black tracking-wider text-white uppercase">
-                        En Preventa
-                    </h2>
-                </div>
+          <!-- TARJETA PELÍCULA 3 -->
+          <div
+            class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer"
+          >
+            <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
+              <img
+                src="https://www.cinex.com.ve/assets/images/posters/954951f20c65fe3d130e9f57372467ee.jpg"
+                alt="Toy Story 5"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl"
+              />
             </div>
-
-            <!-- GRID DE PELÍCULAS  -->
-            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 sm:gap-6">
-                <!-- TARJETA PELÍCULA 1 -->
-                <div
-                    class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer">
-                    <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
-                        <img src="https://m.media-amazon.com/images/M/MV5BMDBmYTZjNjUtN2M1MS00MTQ2LTk2ODgtNzc2M2QyZGE5NTVjXkEyXkFqcGdeQXVyNzAwMjU2MTY@._V1_FMjpg_UX1000_.jpg"
-                            alt="Openhaimer"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl" />
-                    </div>
-                    <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
-                        <h3
-                            class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1">
-                            Openhaimer
-                        </h3>
-                        <span class="text-xs text-gray-500 font-medium">Drama / Biografía</span>
-                        <button
-                            class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-ticket text-xs"></i> Comprar
-                        </button>
-                    </div>
-                </div>
-
-                <!-- TARJETA PELÍCULA 2 -->
-                <div
-                    class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer">
-                    <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
-                        <img src="https://jbseaviqxripjmslpkcc.supabase.co/storage/v1/render/image/public/entertainment/poster/recS9JzoOeowkmayV?width=800&resize=contain&quality=100&v=2026-07-20T14%3A20%3A45.90146%2B00%3A00"
-                            alt="Dune 2"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl" />
-                    </div>
-                    <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
-                        <h3
-                            class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1">
-                            Dune 2
-                        </h3>
-                        <span class="text-xs text-gray-500 font-medium">Ciencia Ficción / Aventura</span>
-                        <button
-                            class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-ticket text-xs"></i> Comprar
-                        </button>
-                    </div>
-                </div>
-
-                <!-- TARJETA PELÍCULA 3 -->
-                <div
-                    class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer">
-                    <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
-                        <img src="https://play-lh.googleusercontent.com/W6HjfNo9I4UF4hTK2AE5ALRAUnR4mSOMsZAKb6WDiavnlSLHi6pDqmvL1hcKnPg9KamImKPIpb4DFq9jYA"
-                            alt="Godzilla"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl" />
-                    </div>
-                    <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
-                        <h3
-                            class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1">
-                            Godzilla x Kong
-                        </h3>
-                        <span class="text-xs text-gray-500 font-medium">Ciencia Ficción / Aventura</span>
-                        <button
-                            class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-ticket text-xs"></i> Comprar
-                        </button>
-                    </div>
-                </div>
-
-                <!-- TARJETA PELÍCULA 4 -->
-                <div
-                    class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer">
-                    <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
-                        <img src="https://cinesunidosweb.blob.core.windows.net/poster/HO00006085.jpg"
-                            alt="Impacto Mortal"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl" />
-                    </div>
-                    <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
-                        <h3
-                            class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1">
-                            Impacto Mortal
-                        </h3>
-
-                        <span class="text-xs text-gray-500 font-medium">Drama / Terror</span>
-                        <button
-                            class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-ticket text-xs"></i> Comprar
-                        </button>
-                    </div>
-                </div>
-                <!-- TARJETA PELÍCULA 5 -->
-                <div
-                    class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer col-span-2 sm:col-span-1">
-                    <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
-                        <img src="https://cinesunidosweb.blob.core.windows.net/poster/HO00006105.jpg"
-                            alt="El Día D: Bajo Presión"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl" />
-                    </div>
-                    <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
-                        <h3
-                            class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1">
-                            El Día D: Bajo Presión
-                        </h3>
-
-                        <span class="text-xs text-gray-500 font-medium">Acción / Drama</span>
-                        <button
-                            class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-ticket text-xs"></i> Comprar
-                        </button>
-                    </div>
-                </div>
-                <!-- TARJETA PELÍCULA 6 -->
-                <div
-                    class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer col-span-2 sm:col-span-1">
-                    <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
-                        <img src="https://image.tmdb.org/t/p/w200/a77OcLmarwiBJakOPPC36m58t4L.jpg"
-                            alt="Maestros del Universo"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl" />
-                    </div>
-                    <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
-                        <h3
-                            class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1">
-                            Maestros del Universo
-                        </h3>
-
-                        <span class="text-xs text-gray-500 font-medium">Acción / Ciencia Ficción</span>
-                        <button
-                            class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-ticket text-xs"></i> Comprar
-                        </button>
-                    </div>
-                </div>
+            <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
+              <h3
+                class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1"
+              >
+                Toy Story 5
+              </h3>
+              <span class="text-xs text-gray-500 font-medium"
+                >Animación / Aventura</span
+              >
+              <button
+                class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2"
+              >
+                <i class="fa-solid fa-ticket text-xs"></i> Comprar
+              </button>
             </div>
-        </section>
+          </div>
+
+          <!-- TARJETA PELÍCULA 4 -->
+          <div
+            class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer"
+          >
+            <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
+              <img
+                src="https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                alt="Spiderman"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl"
+              />
+            </div>
+            <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
+              <h3
+                class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors"
+              >
+                Spiderman
+                <span class="font-light text-xs text-gray-500 block"
+                  >Brand New Day</span
+                >
+              </h3>
+
+              <span class="text-xs text-gray-500 font-medium"
+                >Ciencia Ficción / Aventura</span
+              >
+              <button
+                class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2"
+              >
+                <i class="fa-solid fa-ticket text-xs"></i> Comprar
+              </button>
+            </div>
+          </div>
+          <!-- TARJETA PELÍCULA 5 -->
+          <div
+            class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer"
+          >
+            <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
+              <img
+                src="https://www.cinex.com.ve/assets/images/posters/d7482a6ae4ec5f39fce2c20ddfea0569.jpg.pagespeed.ce.ekQRthAAwA.jpg"
+                alt="Backrooms"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl"
+              />
+            </div>
+            <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
+              <h3
+                class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1"
+              >
+                Backrooms
+              </h3>
+
+              <span class="text-xs text-gray-500 font-medium">Terror</span>
+              <button
+                class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2"
+              >
+                <i class="fa-solid fa-ticket text-xs"></i> Comprar
+              </button>
+            </div>
+          </div>
+          <!-- TARJETA PELÍCULA 6 -->
+          <div
+            class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer"
+          >
+            <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
+              <img
+                src="https://image.tmdb.org/t/p/w200/a77OcLmarwiBJakOPPC36m58t4L.jpg"
+                alt="Maestros del Universo"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl"
+              />
+            </div>
+            <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
+              <h3
+                class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-2"
+              >
+                Maestros del Universo
+              </h3>
+
+              <span class="text-xs text-gray-500 font-medium"
+                >Acción / Ciencia Ficción</span
+              >
+              <button
+                class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2"
+              >
+                <i class="fa-solid fa-ticket text-xs"></i> Comprar
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!----------------------- SECCIÓN 3 PREVENTA --------------->
+      <section
+        class="flex flex-col gap-8 mx-auto px-4 sm:px-8 lg:px-16 pb-12 lg:pb-20"
+      >
+        <!-- TÍTULO DE LA SECCIÓN CARTELERA -->
+        <div class="flex items-center justify-center">
+          <div class="flex items-center gap-3">
+            <h2
+              class="text-2xl sm:text-3xl lg:text-5xl font-black tracking-wider text-white uppercase"
+            >
+              En Preventa
+            </h2>
+          </div>
+        </div>
+
+        <!-- GRID DE PELÍCULAS  -->
+        <div
+          class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 sm:gap-6"
+        >
+          <!-- TARJETA PELÍCULA 1 -->
+          <div
+            class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer"
+          >
+            <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
+              <img
+                src="https://m.media-amazon.com/images/M/MV5BMDBmYTZjNjUtN2M1MS00MTQ2LTk2ODgtNzc2M2QyZGE5NTVjXkEyXkFqcGdeQXVyNzAwMjU2MTY@._V1_FMjpg_UX1000_.jpg"
+                alt="Openhaimer"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl"
+              />
+            </div>
+            <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
+              <h3
+                class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1"
+              >
+                Openhaimer
+              </h3>
+              <span class="text-xs text-gray-500 font-medium"
+                >Drama / Biografía</span
+              >
+              <button
+                class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2"
+              >
+                <i class="fa-solid fa-ticket text-xs"></i> Comprar
+              </button>
+            </div>
+          </div>
+
+          <!-- TARJETA PELÍCULA 2 -->
+          <div
+            class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer"
+          >
+            <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
+              <img
+                src="https://jbseaviqxripjmslpkcc.supabase.co/storage/v1/render/image/public/entertainment/poster/recS9JzoOeowkmayV?width=800&resize=contain&quality=100&v=2026-07-20T14%3A20%3A45.90146%2B00%3A00"
+                alt="Dune 2"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl"
+              />
+            </div>
+            <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
+              <h3
+                class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1"
+              >
+                Dune 2
+              </h3>
+              <span class="text-xs text-gray-500 font-medium"
+                >Ciencia Ficción / Aventura</span
+              >
+              <button
+                class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2"
+              >
+                <i class="fa-solid fa-ticket text-xs"></i> Comprar
+              </button>
+            </div>
+          </div>
+
+          <!-- TARJETA PELÍCULA 3 -->
+          <div
+            class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer"
+          >
+            <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
+              <img
+                src="https://play-lh.googleusercontent.com/W6HjfNo9I4UF4hTK2AE5ALRAUnR4mSOMsZAKb6WDiavnlSLHi6pDqmvL1hcKnPg9KamImKPIpb4DFq9jYA"
+                alt="Godzilla"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl"
+              />
+            </div>
+            <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
+              <h3
+                class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1"
+              >
+                Godzilla x Kong
+              </h3>
+              <span class="text-xs text-gray-500 font-medium"
+                >Ciencia Ficción / Aventura</span
+              >
+              <button
+                class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2"
+              >
+                <i class="fa-solid fa-ticket text-xs"></i> Comprar
+              </button>
+            </div>
+          </div>
+
+          <!-- TARJETA PELÍCULA 4 -->
+          <div
+            class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer"
+          >
+            <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
+              <img
+                src="https://cinesunidosweb.blob.core.windows.net/poster/HO00006085.jpg"
+                alt="Impacto Mortal"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl"
+              />
+            </div>
+            <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
+              <h3
+                class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-1"
+              >
+                Impacto Mortal
+              </h3>
+
+              <span class="text-xs text-gray-500 font-medium"
+                >Drama / Terror</span
+              >
+              <button
+                class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2"
+              >
+                <i class="fa-solid fa-ticket text-xs"></i> Comprar
+              </button>
+            </div>
+          </div>
+          <!-- TARJETA PELÍCULA 5 -->
+          <div
+            class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer"
+          >
+            <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
+              <img
+                src="https://cinesunidosweb.blob.core.windows.net/poster/HO00006105.jpg"
+                alt="El Día D: Bajo Presión"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl"
+              />
+            </div>
+            <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
+              <h3
+                class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-2"
+              >
+                El Día D: Bajo Presión
+              </h3>
+
+              <span class="text-xs text-gray-500 font-medium"
+                >Acción / Drama</span
+              >
+              <button
+                class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2"
+              >
+                <i class="fa-solid fa-ticket text-xs"></i> Comprar
+              </button>
+            </div>
+          </div>
+          <!-- TARJETA PELÍCULA 6 -->
+          <div
+            class="group flex flex-col bg-white rounded-2xl border border-white/10 hover:border-orange-500/50 transition-all duration-300 shadow-lg hover:shadow-2xl hover:-translate-y-2 cursor-pointer"
+          >
+            <div class="relative aspect-[2/3] overflow-hidden rounded-t-2xl">
+              <img
+                src="https://cinesunidosweb.blob.core.windows.net/poster/HO00006103.jpg"
+                alt="Evil Dead: En Llamas"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-t-2xl"
+              />
+            </div>
+            <div class="p-3 sm:p-4 flex flex-col justify-between flex-1 gap-2">
+              <h3
+                class="font-extrabold text-sm sm:text-base text-black group-hover:text-orange-600 transition-colors line-clamp-2"
+              >
+                Evil Dead: En Llamas
+              </h3>
+
+              <span class="text-xs text-gray-500 font-medium">Terror</span>
+              <button
+                class="mt-2 w-full bg-gradient-to-b from-orange-600 to-red-600 text-white hover:scale-105 transition-all duration-300 font-bold text-xs py-2 rounded-full cursor-pointer flex items-center justify-center gap-2"
+              >
+                <i class="fa-solid fa-ticket text-xs"></i> Comprar
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer class="relative z-10 w-full bg-zinc-950 text-white border-t border-white/10 pt-12 pb-6">
-        <div
-            class="max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 mb-8">
-
-            <!-- COLUMNA 1 LOGO E INFORMACIÓN -->
-            <div class="flex flex-col gap-3">
-                <img src="https://www.cinex.com.ve/assets/images/xlogo.png.pagespeed.ic.g7fFsLLvP4.webp"
-                    alt="Logo Cinex" class="w-32 h-auto object-contain">
-                <p class="text-xs text-gray-400 leading-relaxed">
-                    La mejor experiencia de cine, los mejores estrenos y la mejor dulcería en un solo lugar.
-                </p>
-            </div>
-
-            <!-- COLUMNA 2 NAVEGACIÓN RÁPIDA -->
-            <div class="flex flex-col gap-2">
-                <h3 class="font-extrabold text-sm text-orange-500 mb-1">Navegación</h3>
-                <a class="text-xs text-gray-400 hover:text-white transition-colors cursor-pointer">Cartelera</a>
-                <a class="text-xs text-gray-400 hover:text-white transition-colors cursor-pointer">Dulcería</a>
-                <a class="text-xs text-gray-400 hover:text-white transition-colors cursor-pointer">Estrenos</a>
-                <a class="text-xs text-gray-400 hover:text-white transition-colors cursor-pointer">Cines</a>
-            </div>
-
-            <!-- COLUMNA 3 SOPORTE Y LEGAL -->
-            <div class="flex flex-col gap-2">
-                <h3 class="font-extrabold text-sm text-orange-500 mb-1">Atención</h3>
-                <a class="text-xs text-gray-400 hover:text-white transition-colors cursor-pointer">Contáctanos</a>
-                <a class="text-xs text-gray-400 hover:text-white transition-colors cursor-pointer">Comercialización</a>
-                <a class="text-xs text-gray-400 hover:text-white transition-colors cursor-pointer">Términos y
-                    Condiciones</a>
-                <a class="text-xs text-gray-400 hover:text-white transition-colors cursor-pointer">Políticas de
-                    Privacidad</a>
-            </div>
-
-            <!-- COLUMNA 4 REDES SOCIALES -->
-            <div class="flex flex-col gap-3">
-                <h3 class="font-extrabold text-sm uppercase text-orange-500">Síguenos</h3>
-                <div class="flex items-center gap-3">
-                    <a
-                        class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-orange-600 transition-colors cursor-pointer">
-                        <i class="fa-brands fa-facebook-f text-sm"></i>
-                    </a>
-                    <a
-                        class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-orange-600 transition-colors cursor-pointer">
-                        <i class="fa-brands fa-instagram text-sm"></i>
-                    </a>
-                    <a
-                        class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-orange-600 transition-colors cursor-pointer">
-                        <i class="fa-brands fa-x-twitter text-sm"></i>
-                    </a>
-                </div>
-            </div>
-
+    <footer
+      class="relative z-10 w-full bg-zinc-950 text-white border-t border-white/10 pt-12 pb-6"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 mb-8"
+      >
+        <!-- COLUMNA 1 LOGO E INFORMACIÓN -->
+        <div class="flex flex-col gap-3">
+          <img
+            src="https://www.cinex.com.ve/assets/images/xlogo.png.pagespeed.ic.g7fFsLLvP4.webp"
+            alt="Logo Cinex"
+            class="w-32 h-auto object-contain"
+          />
+          <p class="text-xs text-gray-400 leading-relaxed">
+            La mejor experiencia de cine, los mejores estrenos y la mejor
+            dulcería en un solo lugar.
+          </p>
         </div>
 
-        <!-- COPYRIGHT -->
-        <div
-            class="max-w-7xl mx-auto px-6 lg:px-12 border-t border-white/5 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-gray-500 text-center sm:text-left">
-            <div>
-                <p>© 2026 Cinex. sin ningún derecho reservado porque esto es una copia</p>
-            </div>
-            <div>
-                <p>Diseñado con Tailwind CSS por <span class="font-light text-white">Juan Cárdenas</span>
-                </p>
-            </div>
+        <!-- COLUMNA 2 NAVEGACIÓN RÁPIDA -->
+        <div class="flex flex-col gap-2">
+          <h3 class="font-extrabold text-sm text-orange-500 mb-1">
+            Navegación
+          </h3>
+          <a
+            class="text-xs text-gray-400 hover:text-white transition-colors cursor-pointer"
+            >Cartelera</a
+          >
+          <a
+            class="text-xs text-gray-400 hover:text-white transition-colors cursor-pointer"
+            >Dulcería</a
+          >
+          <a
+            class="text-xs text-gray-400 hover:text-white transition-colors cursor-pointer"
+            >Estrenos</a
+          >
+          <a
+            class="text-xs text-gray-400 hover:text-white transition-colors cursor-pointer"
+            >Cines</a
+          >
         </div>
 
+        <!-- COLUMNA 3 SOPORTE Y LEGAL -->
+        <div class="flex flex-col gap-2">
+          <h3 class="font-extrabold text-sm text-orange-500 mb-1">Atención</h3>
+          <a
+            class="text-xs text-gray-400 hover:text-white transition-colors cursor-pointer"
+            >Contáctanos</a
+          >
+          <a
+            class="text-xs text-gray-400 hover:text-white transition-colors cursor-pointer"
+            >Comercialización</a
+          >
+          <a
+            class="text-xs text-gray-400 hover:text-white transition-colors cursor-pointer"
+            >Términos y Condiciones</a
+          >
+          <a
+            class="text-xs text-gray-400 hover:text-white transition-colors cursor-pointer"
+            >Políticas de Privacidad</a
+          >
+        </div>
+
+        <!-- COLUMNA 4 REDES SOCIALES -->
+        <div class="flex flex-col gap-3">
+          <h3 class="font-extrabold text-sm uppercase text-orange-500">
+            Síguenos
+          </h3>
+          <div class="flex items-center gap-3">
+            <a
+              class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-orange-600 transition-colors cursor-pointer"
+            >
+              <i class="fa-brands fa-facebook-f text-sm"></i>
+            </a>
+            <a
+              class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-orange-600 transition-colors cursor-pointer"
+            >
+              <i class="fa-brands fa-instagram text-sm"></i>
+            </a>
+            <a
+              class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-orange-600 transition-colors cursor-pointer"
+            >
+              <i class="fa-brands fa-x-twitter text-sm"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- COPYRIGHT -->
+      <div
+        class="max-w-7xl mx-auto px-6 lg:px-12 border-t border-white/5 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-gray-500 text-center sm:text-left"
+      >
+        <div>
+          <p>
+            © 2026 Cinex. sin ningún derecho reservado porque esto es una copia
+          </p>
+        </div>
+        <div>
+          <p>
+            Diseñado con Tailwind CSS por
+            <span class="font-light text-white">Juan Cárdenas</span>
+          </p>
+        </div>
+      </div>
     </footer>
-</body>
-
+  </body>
 </html>
